@@ -3,7 +3,7 @@
 ## Description: 
 Chains are the first part in the process to obtain chain-mail armor.
 
-## How to obtain chains:
+## How to obtain:
 Chains are obtained by placing an iron ingot in a crafting grid along with a hammer from TurkeyUtil. This yields 16 chains.
 
 ## Uses:
