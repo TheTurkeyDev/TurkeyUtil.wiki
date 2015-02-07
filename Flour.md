@@ -8,7 +8,7 @@ Flour is obtained by placing a piece of wheat with a hammer in the crafting grid
 
 ## Uses:
 Flour is used to create these items:
-*Hound Biscuit
-*Noodles
-*KeyLime Pie
-*Waffle
+* Hound Biscuit
+* Noodles
+* KeyLime Pie
+* Waffle
