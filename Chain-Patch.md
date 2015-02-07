@@ -3,7 +3,7 @@
 ## Description: 
 Chain Patches are the second part in the process to obtain chain-mail armor.
 
-## How to obtain chains:
+## How to obtain:
 Chain Patches are obtained by 9 chains, spread in a crafting grid. This yields 1 Chain Patch.
 
 ## Uses:
